@@ -1,0 +1,17 @@
+Commodity,Year,Planted Acres,Harvested Acres,Yield,Yield Unit,Production,Production Unit,Utilized Production,Price,Price Unit,Total Value (USD),U.S. Rank,CA Share of U.S. Receipts (%),Export Value (USD),Export Change (%),CA Share of U.S. Exports (%),Organic Harvested Acres,Organic Producer Count,Notes
+Dairy Products (Milk),2022,,,,,6371017.0,,,23.4,$/cwt,7240000000,1,,3196000000,0.358,33.10%,,,Export = whey; lactose; milk powder
+Grapes (All),2022,,828000.0,6.65,tons/acre,5510000.0,tons,,,,6482000000,1,,2173000000,Mixed,95.70%,21604.25,374.0,Combined: table + wine + raisins
+Cattle & Calves,2022,,,,,5200000.0,head,,,,619000000,7,,619000000,0.083,5.00%,,,Export category = Beef & Products
+Lettuce (All),2022,115800.0,115400.0,,,30095000.0,cwt,30064900.0,,,2189894000,1,76.5,352000000,0.156,64.80%,18095.82,144.0,Leaf + romaine
+Almonds (Shelled),2022,1350000.0,280000.0,1900.0,lbs/acre,2565000.0,1000 lbs,,1.4,$/lb,3515400000,1,100.0,4656000000,0.002,100%,41058.71,271.0,Bearing + nonbearing
+Strawberries (All),2022,,42000.0,590.0,cwt/acre,24800000.0,cwt,24780000.0,108.0,$/cwt,2684770000,1,84.0,482000000,0.014,89.20%,6741.28,562.0,Fresh + frozen
+Tomatoes (All),2022,249000.0,242800.0,895.0,cwt/acre,217306000.0,cwt,215784900.0,6.76,$/cwt,1458408000,1,81.9,682000000,0.035,100%,14991.04,837.0,Fresh tomato value withheld
+Carrots (All),2022,53700.0,53600.0,450.0,cwt/acre,24120000.0,cwt,24120000.0,37.8,$/cwt,911857000,1,94.5,90000000,-0.016,82.10%,20510.8,581.0,Includes baby + fresh
+Dairy Products (Milk),2023,,,,,40900000000,lbs,,19.9,cwt,8130000000,1,17.7,2580000000,-19.3,,,,"#1 in butter; mozzarella; Hispanic-style cheese"
+Grapes (All),2023,890000,844000,6.85,tons/acre,5780000,tons,5780000,1540,ton,8890000000,2,,616000000,,100,21526.47,,Table + wine + raisin grapes
+Cattle & Calves,2023,,,,,,lbs liveweight,,159,cwt,4760000000,4,4.7,496000000,,,1104396.8,183,Beef & products export category
+Lettuce (All),2023,,263500,,,4091700,tons,,,,3930867000,7,65.6,478000000,0.1,65.6,46768.61,780,Highest-valued vegetable crop
+Almonds (Shelled),2023,1380000,1380000,1790,lbs/acre,2470000000,lbs,2470000000,1.64,lb,3880240000,3,74.3,1600000000,9.7,100,35632.28,175,Tree nut category
+Strawberries (All),2023,,42700,575,cwt/acre,24600000,cwt,24575400,121,cwt,2965387000,5,,509000000,5.4,89.7,9013.5,573,Fresh + processed
+Tomatoes (All),2023,286000,271900,970,tons/acre,263743000,tons,261633100,8.66,ton,2264695000,8,29.6,769000000,11,29.6,17722.53,882,Fresh-market data withheld
+Carrots (All),2023,54500,54500,395,cwt/acre,21527500,cwt,21527500,56.4,cwt,1213700000,13,91.4,90000000,0.6,80.8,21414.59,603,
